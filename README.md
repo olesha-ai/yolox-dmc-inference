@@ -4,13 +4,29 @@ Standalone **DMC_Inspector** pipeline: polygon **YOLOX** detection (640 / ROI re
 
 ---
 
-## License
+## License & Commercial Restrictions
 
-Proprietary **Non-Commercial Research and Educational License** — see [LICENSE.md](LICENSE.md). Commercial / production-line use of the binary, configs, or weights is **not** permitted.
+* **Project License:** Proprietary **Non-Commercial Research and Educational License** — [LICENSE.md](LICENSE.md).
+* **Non-commercial use only:** Running the binary, configs, or weights on production lines, factory floors, or for commercial automation is **prohibited**.
+* **Independent research:** Personal project on privately owned hardware; not affiliated with any employer or brand.
 
 ---
 
-## Screenshots
+## Training Methodology & Data (Synthetic Only)
+
+PoC focused on **structural layout** of DMC frames and peened marks.
+
+* **Synthetic dataset:** Training images from [DPM-Pattern-Image-Generator](https://github.com/olesha-ai/DPM-Pattern-Image-Generator).
+* **No factory validation:** Not trained on proprietary shop-floor parts; domestic checks used a webcam and **printed synthetic sheets**.
+* **Good vs defect patterns** (reference samples):
+
+| Reference (`good_DMC.png`) | Multi-defect (`bad_DMC.png`) |
+|:---:|:---:|
+| ![Good DMC](good_DMC.png) | ![Bad DMC](bad_DMC.png) |
+
+---
+
+## Application Screenshots
 
 ### Inspection (live)
 
